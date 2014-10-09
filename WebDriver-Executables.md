@@ -1,0 +1,22 @@
+The Getting Started with Selenium framework simplifies things a little bit (as well as potentially making this more confusing) by allowing cross-platform WebDriver executables to exist.
+
+ChromeDriver
+===
+### Mac Installation
+  1. Open your terminal, and `cd` to the root directory that is using Getting Started with Selenium
+  2. Paste this into your Mac terminal, and execute:
+
+  ```sh
+  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/Mac.sh | sh
+  ```
+  
+### Linux Installation
+  1. Open your terminal, and `cd` to the root directory that is using Getting Started with Selenium
+  2. Paste this into your Linux terminal, and execute:
+
+  ```sh
+  # 32 bit
+  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/Linux32.sh | sh
+  # 64 bit
+  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/Linux64.sh | sh
+  ```
