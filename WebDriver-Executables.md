@@ -3,7 +3,7 @@ The Conductor framework simplifies things a little bit (as well as potentially m
 ChromeDriver
 ===
 ### Mac Installation
-  1. Open your terminal, and `cd` to the root directory that is using Getting Started with Selenium
+  1. Open your terminal, and `cd` to the root directory that is using Conductor
   2. Paste this into your Mac terminal, and execute:
 
   ```sh
@@ -11,7 +11,7 @@ ChromeDriver
   ```
   
 ### Linux Installation
-  1. Open your terminal, and `cd` to the root directory that is using Getting Started with Selenium
+  1. Open your terminal, and `cd` to the root directory that is using Conductor
   2. Paste this into your Linux terminal, and execute:
 
   ```sh
