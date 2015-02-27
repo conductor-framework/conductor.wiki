@@ -1,4 +1,4 @@
-The Getting Started with Selenium framework simplifies things a little bit (as well as potentially making this more confusing) by allowing cross-platform WebDriver executables to exist.
+The Conductor framework simplifies things a little bit (as well as potentially making this more confusing) by allowing cross-platform WebDriver executables to exist.
 
 ChromeDriver
 ===
