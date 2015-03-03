@@ -20,3 +20,8 @@ ChromeDriver
   # 64 bit
   \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/Linux64.sh | sh
   ```
+
+### Windows Installation
+  *there is no script for windows yet*
+  1. [Download Chromedriver zip](http://chromedriver.storage.googleapis.com/2.14/chromedriver_win32.zip)
+  2. Unzip `chromedriver.exe` and put it in the project root.
