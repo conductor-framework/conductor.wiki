@@ -23,5 +23,5 @@ ChromeDriver
 
 ### Windows Installation
   *there is no script for windows yet*
-  1. [Download Chromedriver zip](http://chromedriver.storage.googleapis.com/2.14/chromedriver_win32.zip)
+  1. [Download](https://chromedriver.storage.googleapis.com/index.html) the latest `chromedriver_win32.zip`
   2. Unzip `chromedriver.exe` and put it in the project root.
