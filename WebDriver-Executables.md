@@ -25,3 +25,11 @@ ChromeDriver
   *there is no script for windows yet*
   1. [Download](https://chromedriver.storage.googleapis.com/index.html) the latest `chromedriver_win32.zip`
   2. Unzip `chromedriver.exe` and put it in the project root.
+
+SafariDriver
+===
+
+### Mac (Only)
+
+Download the official [Safari Extension](http://selenium-release.storage.googleapis.com/2.48/SafariDriver.safariextz) and ensure you are able to see the Selenium logo by the address bar.
+![enabled extension](http://i.imgur.com/EpgPLwc.png)
