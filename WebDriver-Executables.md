@@ -33,3 +33,12 @@ SafariDriver
 
 Download the official [Safari Extension](http://selenium-release.storage.googleapis.com/2.48/SafariDriver.safariextz) and ensure you are able to see the Selenium logo by the address bar.
 ![enabled extension](http://i.imgur.com/EpgPLwc.png)
+
+IEDriver
+========
+
+### Windows (Only)
+
+Download IEDriverServer.exe ([x86](http://selenium-release.storage.googleapis.com/2.52/IEDriverServer_Win32_2.52.0.zip), [x64](http://selenium-release.storage.googleapis.com/2.52/IEDriverServer_x64_2.52.0.zip))
+
+Unzip the executable within, and rename IEDriverServer to `iedriver` and place it into the project directory.
