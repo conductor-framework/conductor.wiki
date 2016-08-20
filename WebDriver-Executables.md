@@ -7,8 +7,8 @@ ChromeDriver
   2. Paste this into your Mac terminal, and execute:
 
   ```sh
-  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/336d2a35201e66c8035710ca5f0d350eb82eb334/Mac.sh | sh
-  ```
+  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/ff4029d8e3874dc4e3d635bc1904a77d65032ce7/Mac.sh
+```
   
 ### Linux Installation
   1. Open your terminal, and `cd` to the root directory that is using Conductor
