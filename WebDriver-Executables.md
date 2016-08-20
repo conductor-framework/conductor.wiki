@@ -18,7 +18,7 @@ ChromeDriver
   # 32 bit
   \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/ff4029d8e3874dc4e3d635bc1904a77d65032ce7/Linux32.sh | sh
   # 64 bit
-  \curl -k https://gist.github.com/ddavison/936d843ad17140021fad/raw/ff4029d8e3874dc4e3d635bc1904a77d65032ce7/Linux64.sh | sh
+  \curl -k https://gist.githubusercontent.com/ddavison/936d843ad17140021fad/raw/ff4029d8e3874dc4e3d635bc1904a77d65032ce7/Linux64.sh | sh
   ```
 
 ### Windows Installation
